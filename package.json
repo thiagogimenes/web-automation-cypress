@@ -1,0 +1,14 @@
+{
+  "name": "web-automation-cypress",
+  "version": "1.0.0",
+  "description": "Estudo de cypress usando o souceDemo para teste automatizado web",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "gimenes.thiago",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.10.0"
+  }
+}
